@@ -1,0 +1,1 @@
+# CC Color Patch`n`nLSPosed/LSPlant module for recoloring HyperOS / MIUI Control Center icons. Customize colors and regex rules through Settings.Secure or a SystemUI JSON configuration.`n`nSource: https://github.com/ngohtrongtin/color-patch`n`nScope: `com.android.systemui`, `miui.systemui.plugin`
